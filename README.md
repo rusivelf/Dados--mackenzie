@@ -1,4 +1,3 @@
-[README.md](https://github.com/user-attachments/files/35558605/README.md)
 # Análise dos Cursos de Tecnologia da UNIP: Presencial x EAD
 
 [![Universidade Presbiteriana Mackenzie](https://img.shields.io/badge/Mackenzie-FCI-red.svg)](https://www.mackenzie.br/)
