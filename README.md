@@ -1,20 +1,41 @@
+[README.md](https://github.com/user-attachments/files/35558605/README.md)
 # Análise dos Cursos de Tecnologia da UNIP: Presencial x EAD
 
-Projeto da disciplina **Projeto I**, curso de Tecnologia em Banco de Dados, Universidade Presbiteriana Mackenzie.
+[![Universidade Presbiteriana Mackenzie](https://img.shields.io/badge/Mackenzie-FCI-red.svg)](https://www.mackenzie.br/)
+[![Python](https://img.shields.io/badge/Python-3.13-blue.svg)](https://www.python.org/)
+[![Status](https://img.shields.io/badge/Status-Concluído%20(Etapa%204)-success.svg)]()
+[![ODS 4](https://img.shields.io/badge/ODS-4%20Educação%20de%20Qualidade-green.svg)](https://brasil.un.org/pt-br/sdgs/4)
 
-## Objetivo
+Projeto da disciplina **Projeto I**, do curso de Tecnologia em Banco de Dados da **Universidade Presbiteriana Mackenzie** (Faculdade de Computação e Informática - FCI).
 
-Analisar e comparar os cursos de graduação da área de Computação e Tecnologias da Informação e Comunicação (TIC) da **Universidade Paulista (UNIP)** nas modalidades **presencial** e **EAD**, considerando oferta, distribuição geográfica e distribuição dos estudantes, a partir dos **Microdados do Censo da Educação Superior 2024** (Inep). O estudo está relacionado ao ODS 4, Educação de Qualidade.
+---
 
-## Sumário
+## 📺 Vídeo da Apresentação Final (Etapa 4)
 
-- [Objetivo](#objetivo)
-- [Integrantes](#integrantes---grupo-6)
-- [Estrutura do repositório](#estrutura-do-repositório)
-- [Fonte de dados](#fonte-de-dados)
-- [Andamento do projeto](#andamento-do-projeto)
+Assista à apresentação final completa com storytelling em 4 minutos e 55 segundos:
 
-## Integrantes - Grupo 6
+▶️ **[Assistir no YouTube: Análise dos Cursos de Tecnologia da UNIP: Presencial vs EAD](https://www.youtube.com/watch?v=Lzhyr2ElFwU)**
+
+📄 **Documento final (Etapas 1 a 4):** [`docs/A4_Projeto_Aplicado_Documento_Final.pdf`](docs/A4_Projeto_Aplicado_Documento_Final.pdf)
+
+---
+
+## 🎯 Objetivo
+
+Analisar e comparar os cursos de graduação da área de Computação e Tecnologias da Informação e Comunicação (TIC) da **Universidade Paulista (UNIP)** nas modalidades **presencial** e **EAD**, considerando oferta, distribuição geográfica e fluxo de estudantes (ingressantes, matrículas e concluintes), a partir dos **Microdados do Censo da Educação Superior 2024** (Inep).
+
+---
+
+## 🗂️ Base de dados
+
+- **Fonte:** [Microdados do Censo da Educação Superior 2024](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/microdados), do Inep (arquivo `MICRODADOS_CADASTRO_CURSOS_2024.CSV`, 720.349 registros).
+- **Recorte:** UNIP (código da instituição 322) e área de Computação e TIC, com **1.651 registros**, **7 cursos**, **493 municípios** (contados pelo nome e pela UF) e as **27 unidades federativas**.
+- **Unidade de análise:** cada registro é uma **oferta**, ou seja, um curso oferecido em um município. Uma oferta não é um polo físico.
+- O significado de cada variável está em [`data/dicionario_dados.md`](data/dicionario_dados.md).
+
+---
+
+## 👥 Integrantes (Grupo 6)
 
 | Nome | RA | E-mail |
 |---|---|---|
@@ -23,40 +44,85 @@ Analisar e comparar os cursos de graduação da área de Computação e Tecnolog
 | Rusivel Samuel Vieira de Farias | 10776024 | rusivelf@gmail.com |
 | Thiago Costa Ribeiro Moura Martins | 10773524 | thcosta.dados@outlook.com |
 
-## Estrutura do repositório
+---
+
+## 🔍 Principais Achados da Pesquisa
+
+| Achado | Evidência nos Dados | O que significa na prática |
+|---|---|---|
+| **1. Muitas ofertas, poucos alunos** | EAD responde por **95,4% dos registros** e declara 341 mil vagas, mas concentra apenas **42,0% das matrículas**. O presencial tem **4,6% das ofertas** e reúne **58,0% dos alunos**. | Mais ofertas e vagas declaradas não garantem alunos matriculados. |
+| **2. Alunos do EAD hiper-concentrados** | **31 das 1.565 ofertas EAD** reúnem metade de todos os alunos. **427 ofertas (27,3%) não têm nenhum aluno matriculado**. Em 70 municípios, nenhum aluno cursa TI. | Poucas ofertas de grande porte sustentam o EAD, e centenas de ofertas de TIC ficam sem nenhum aluno. |
+| **3. Presencial concentrado em sedes de grande escala** | **43 sedes com mais de 100 matrículas** concentram 89,7% dos alunos presenciais. Média de **172,6 matrículas por sede** contra **6,1 por oferta EAD**. | As duas modalidades operam em escalas e modelos logísticos totalmente distintos. |
+| **4. Concentração geográfica no Sudeste** | **85,5% das matrículas** estão no Sudeste e **83,9% no estado de São Paulo**. As regiões Nordeste e Sul só contam com EAD e somam menos de 3% dos alunos. | A abrangência nacional da UNIP é muito mais ampla na oferta cadastral do que nos alunos reais. |
+| **5. Conclusão menor no EAD** | Razão de **20,0% de concluintes por ingressante** no EAD contra **24,9% no presencial**. Em Ciência da Computação (EAD), apenas **1,8%** dos matriculados se formaram em 2024. | Vale acompanhar a permanência e a conclusão no EAD. Como o Censo não acompanha turmas, esses números não medem evasão. |
+
+---
+
+## 💡 Quatro Recomendações Estratégicas para a UNIP
+
+1. **Revisar ofertas sem matrículas:** Avaliar as 427 ofertas de TIC sem nenhum aluno e decidir se cada uma é mantida, unida a outra ou fortalecida com ações de captação.
+2. **Acompanhar permanência no EAD:** Focar especialmente no curso de Ciência da Computação, estruturando suporte pedagógico e tutoria para elevar a taxa de conclusão.
+3. **Avaliar oportunidades fora do Sudeste:** Estudar o crescimento no Nordeste e no Sul, onde a UNIP não tem sede presencial e o EAD é o único caminho, a partir das cidades que já reúnem alunos.
+4. **Descentralizar o registro de vagas e inscritos:** Passar a registrar vagas e candidatos por polo (hoje só presentes no agregado nacional do Inep), permitindo análises locais de demanda real.
+
+---
+
+## 📁 Estrutura do Repositório
 
 ```
 Dados--mackenzie/
-├── README.md
-├── docs/          -> documentos entregáveis de cada etapa (Word/PDF), versões mantidas
-│   ├── A1_Projeto_Aplicado_Etapa1.docx/.pdf             -> entrega da Etapa 1
-│   ├── A2_Projeto_Aplicado_Etapa2_EDA.docx/.pdf         -> entrega da Etapa 2 (Etapa 1 + Etapa 2)
-│   └── A3_Projeto_Aplicado_Etapa3_Storytelling.docx/.pdf -> entrega da Etapa 3 (Data Storytelling)
-├── data/          -> dicionário de dados / metadados e a base filtrada (UNIP + TIC)
-└── src/           -> notebooks Jupyter (Python) e gráficos gerados por eles
-    ├── analise_exploratoria_unip_tic.ipynb   -> análise exploratória (Etapa 2)
-    ├── storytelling_etapa3.ipynb             -> análises de apoio à narrativa (Etapa 3)
-    └── fig_*.png                             -> gráficos usados no relatório da Etapa 3
+├── README.md                                  <- Apresentação geral, achados e link do vídeo
+├── data/
+│   ├── dicionario_dados.md                    <- Dicionário e metadados das 18 variáveis
+│   ├── unip_tic_completo.csv                  <- Recorte UNIP TIC (223 colunas, 1.651 linhas)
+│   └── unip_tic_variaveis_selecionadas.csv    <- Base tratada com 18 variáveis analíticas
+├── docs/
+│   ├── A1_Projeto_Aplicado_Etapa1.docx/.pdf             <- Entrega da Etapa 1 (Definição e Contexto)
+│   ├── A2_Projeto_Aplicado_Etapa2_EDA.docx/.pdf         <- Entrega da Etapa 2 (Exploratória e Pipeline)
+│   ├── A3_Projeto_Aplicado_Etapa3_Storytelling.docx/.pdf<- Entrega da Etapa 3 (Storytelling e Métricas)
+│   ├── A4_Projeto_Aplicado_Documento_Final.docx/.pdf   <- Documento Final Consolidado (Etapas 1 a 4)
+│   └── Video_final_UNIP_Presencial_x_EAD_Etapa_4.pptx  <- Slides do vídeo, com a fala de cada cena nas anotações
+└── src/
+    ├── analise_exploratoria_unip_tic.ipynb    <- Notebook com EDA completa (Etapa 2)
+    ├── storytelling_etapa3.ipynb              <- Notebook com as análises das Etapas 3 e 4 e os gráficos do relatório
+    ├── graficos_slides_etapa4.py              <- Script que gera os gráficos dos slides do vídeo
+    ├── fig_*.png                              <- Figuras geradas para o relatório
+    └── slide*.png                             <- Gráficos usados nos slides do vídeo
 ```
 
-## Fonte de dados
+---
 
-- **Origem:** Microdados do Censo da Educação Superior 2024, do Instituto Nacional de Estudos e Pesquisas Educacionais Anísio Teixeira (Inep), Portal de Dados Abertos.
-- **Arquivo:** `MICRODADOS_CADASTRO_CURSOS_2024` (CSV, delimitado por `;`, 720.349 registros, 223 colunas, todas as IES do Brasil).
-- **Recorte aplicado:** `CO_IES` = 322 (Universidade Paulista) + área de Computação e Tecnologias da Informação e Comunicação (TIC), segundo a classificação CINE Brasil → **1.651 registros** (76 presencial + 1.575 EAD), 7 cursos distintos, em 490 municípios e nas 27 unidades federativas do país.
-- Os arquivos filtrados (`unip_tic_completo.csv` e `unip_tic_variaveis_selecionadas.csv`) e o dicionário de variáveis estão em [`data/`](data/dicionario_dados.md).
-- A Análise Exploratória de Dados completa (medidas estatísticas, distribuição, correlações, outliers) está em [`src/analise_exploratoria_unip_tic.ipynb`](src/analise_exploratoria_unip_tic.ipynb).
-- As análises de apoio ao Data Storytelling (variância, perfil das 18 variáveis, concentração das matrículas, porte das ofertas, geografia das matrículas e indicadores por modalidade, grau e curso) estão em [`src/storytelling_etapa3.ipynb`](src/storytelling_etapa3.ipynb).
-- Nos notebooks, cada registro é chamado de oferta: um curso de TIC oferecido em um município. Uma oferta não é um polo físico.
+## ⚙️ Reprodutibilidade da Análise
 
-### Como executar
+Para clonar e reproduzir o ambiente localmente:
 
-1. Instale as bibliotecas: `pip install pandas numpy seaborn matplotlib jupyter`
-2. Abra a pasta `src/` no Jupyter e execute os notebooks de cima para baixo. Eles leem `../data/unip_tic_variaveis_selecionadas.csv` e salvam os gráficos na própria pasta `src/`.
+```bash
+# Clonar o repositório
+git clone https://github.com/rusivelf/Dados--mackenzie.git
+cd Dados--mackenzie
 
-## Andamento do projeto
+# Criar ambiente virtual
+python -m venv venv
+venv\Scripts\activate     # Windows
+source venv/bin/activate  # Linux/Mac
 
-- [x] **Etapa 1**: Metas e milestones (definição de grupo, tema, objetivos, cronograma e identificação da base de dados)
-- [x] **Etapa 2**: Definição do produto (proposta analítica, pipeline de dados e Análise Exploratória de Dados em Python)
-- [x] **Etapa 3**: Data Storytelling (achados, esboço da narrativa e roteiro com falas do vídeo, análise exploratória revisada)
-- [ ] **Etapa 4**: Encerramento (gravação do vídeo final de até 4 minutos)
+# Instalar dependências
+pip install pandas numpy matplotlib seaborn scipy jupyter
+```
+
+Depois, abra a pasta `src/` no Jupyter e execute os notebooks de cima para baixo. Eles leem `../data/unip_tic_variaveis_selecionadas.csv` e salvam os gráficos na própria pasta `src/`. Para refazer os gráficos dos slides, rode `python graficos_slides_etapa4.py` dentro de `src/`.
+
+---
+
+## ✅ Etapas do projeto
+
+- [x] **Etapa 1:** metas e milestones (organização, contexto, problema, objetivos, dados e cronograma)
+- [x] **Etapa 2:** análise exploratória em Python e proposta do produto analítico
+- [x] **Etapa 3:** principais achados e esboço do Data Storytelling
+- [x] **Etapa 4:** vídeo final e documento final com todas as etapas
+
+---
+
+## 📜 Declaração de Uso Ético de IA
+
+Seguindo as diretrizes acadêmicas da Universidade Presbiteriana Mackenzie, o grupo declara que utilizou ferramentas de inteligência artificial de forma consciente, crítica e orientada à produtividade. A IA foi empregada como suporte na revisão textual, verificação de consistência estatística e roteirização. Todas as análises, interpretações pedagógicas, gravações de voz e decisões analíticas foram concebidas, validadas e aprovadas pelos integrantes do Grupo 6.
