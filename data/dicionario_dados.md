@@ -3,7 +3,7 @@
 **Fonte:** Microdados do Censo da Educação Superior 2024 (Inep)
 **Arquivo de origem:** `MICRODADOS_CADASTRO_CURSOS_2024.CSV` (delimitado por `;`, 720.349 registros, 223 colunas, todas as IES do Brasil)
 **Filtro aplicado:** `CO_IES` = 322 (Universidade Paulista) + `CO_CINE_AREA_GERAL` = Computação e Tecnologias da Informação e Comunicação (TIC)
-**Resultado do filtro:** 1.651 registros (76 presencial + 1.575 EAD), 7 cursos distintos, presentes em 490 municípios e nas 27 unidades federativas do país
+**Resultado do filtro:** 1.651 registros (76 presencial + 1.575 EAD), 7 cursos distintos, presentes em 493 municípios (contados pelo nome e pela UF, já que Cascavel, Itaporanga e Tabatinga existem em dois estados) e nas 27 unidades federativas do país
 
 ## Arquivos filtrados disponíveis nesta pasta
 
@@ -33,4 +33,4 @@
 | QT_MAT | Quantidade de matrículas |
 | QT_CONC | Quantidade de concluintes |
 
-18 variáveis selecionadas das 223 originais, relacionadas à identificação dos cursos, modalidade de ensino, localização geográfica e indicadores de oferta e de estudantes. Detalhes da comparação Presencial x EAD estão no relatório das Etapas 1 e 2 (`docs/A2_Projeto_Aplicado_Etapa2_EDA.pdf`, seções 3.4 e 5.7).
+18 variáveis selecionadas das 223 originais, relacionadas à identificação dos cursos, modalidade de ensino, localização geográfica e indicadores de oferta e de estudantes. Detalhes da comparação Presencial x EAD estão no documento final (`docs/A4_Projeto_Aplicado_Documento_Final.pdf`, Capítulos 3, 5 e 7).
